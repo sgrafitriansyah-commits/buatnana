@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Girlfriend?</title>
+
+    <style>
+        body {
+            background-color: #ffe6f2;
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            padding: 40px;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        h1 {
+            color: #ff5fa3;
+            font-size: 32px;
+            margin-top: 25px;
+        }
+
+        .btn-container {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        button {
+            padding: 12px 28px;
+            font-size: 18px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        #yesBtn {
+            background-color: #34c759;
+            color: white;
+        }
+
+        #yesBtn:hover {
+            background-color: #28a745;
+        }
+
+        #noBtn {
+            background-color: #ff4d4d;
+            color: white;
+        }
+
+        #noBtn:hover {
+            background-color: #e63939;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="data:image/jpeg;base64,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" alt="Cat">
+
+    <h1>Will you be my Girlfriend?</h1>
+
+    <div class="btn-container">
+        <button id="yesBtn">Yes</button>
+        <button id="noBtn">No</button>
+    </div>
+
+    <script>
+        document.getElementById("yesBtn").addEventListener("click", function () {
+            alert("Yayyyy 💖🥳");
+        });
+
+        document.getElementById("noBtn").addEventListener("click", function () {
+            alert("Kamu harus pilih tombol hijau 😾💗");
+        });
+    </script>
+
+</body>
+</html>
